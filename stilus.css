@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-image: url(kepek/hatter.jpg);
+}
+#main {
+  width: 80%;
+  max-width: 1000px;
+  margin: auto;
+  background-color: RGB(255, 255, 230);
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-areas:
+    "H H"
+    "N N"
+    "AS AR"
+    "F F";
+  gap: 10px;
+}
+.header {
+  grid-area: H;
+  background-image: url(kepek/fejlec.jpg);
+  height: 550px;
+  color: red;
+  padding: 60px;
+  text-align: center;
+}
+.header img {
+  opacity: 0, 5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.nav {
+  grid-area: N;
+  background-color: red;
+  height: 50px;
+}
+.nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.nav li {
+  border-top: 1px solid white;
+  border-bottom: 1px solid white;
+  padding: 5px;
+  text-decoration-thickness: 25%;
+  text-align: center;
+  color: white;
+}
+.nav li:hover {
+  background-color: green;
+}
+.aside {
+  grid-area: AS;
+}
+.aside img {
+  width: 100%;
+  border: 1px solid red;
+}
+h2 {
+  font-size: 15px;
+  color: #ff1a1a;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+.article {
+  grid-area: AR;
+}
+.article img {
+  float: right;
+  border-radius: 15px 15px 15px 15px;
+}
+.footer {
+  grid-area: F;
+  background-color: red;
+  text-align: center;
+  color: white;
+}
+
+@media screen and (max-width: 700px){
+    #main{
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas: 
+        "H"
+        "N"
+        "AR" 
+        "AS"
+        "F";
+    }
+    .nav{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
